@@ -1,0 +1,9 @@
+11-12-2026 13:11:02 - Attempt to read property "title" on array in C:\xampp\htdocs\app\catalog.php:14
+11-12-2026 13:11:02 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\app\catalog.php:14
+11-12-2026 13:11:02 - Attempt to read property "author" on array in C:\xampp\htdocs\app\catalog.php:15
+11-12-2026 13:11:02 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\app\catalog.php:15
+11-12-2026 13:11:02 - Attempt to read property "pubyear" on array in C:\xampp\htdocs\app\catalog.php:16
+11-12-2026 13:11:02 - Attempt to read property "price" on array in C:\xampp\htdocs\app\catalog.php:17
+11-12-2026 13:11:02 - Attempt to read property "id" on array in C:\xampp\htdocs\app\catalog.php:18
+11-12-2026 13:13:20 - Creation of dynamic property Book::$quantity is deprecated in C:\xampp\htdocs\core\Eshop.class.php:47
+11-12-2026 13:15:06 - SQLSTATE[HY000]: General error: 2014 Cannot execute queries while there are pending result sets. Consider unsetting the previous PDOStatement or calling PDOStatement::closeCursor() in C:\xampp\htdocs\core\Eshop.class.php:74
